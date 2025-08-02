@@ -27,7 +27,7 @@ AskMobile is a GenAI-powered assistant that helps users find the best smartphone
 ## 📦 Local Setup
 
 ```bash
-git clone https://github.com/yourusername/genai-smartphone-recommender.git
+git clone https://github.com/dhruvsinghrao95/genai-smartphone-recommender.git
 cd genai-smartphone-recommender
 pip install -r requirements.txt
 streamlit run app.py
